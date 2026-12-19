@@ -15,7 +15,7 @@ I turn technology risk into clear, actionable insight. My background bridges **a
 |---|---|---|
 | [ITGC & ISO 27001 Audit Toolkit](https://github.com/ElishaNMakaza/itgc-iso27001-audit-toolkit) | 25 ITGC tests mapped to ISO 27001:2022 and the Essential Eight, with an SoA template, Excel workbook, worked example and Python automation | Live |
 | AI Governance Control Mapping | NIST AI RMF crosswalk to ISO/IEC 42001, ISO/IEC 27001, the NIST Cyber AI Profile and the CIS AI companion guides, with audit evidence for each row | Coming soon |
-| AI Privacy Risk Pack | Risk scenarios, register, control library and risk appetite for AI systems that collect personal information, ahead of the next Privacy Act tranche | Coming soon |
+| [AI Privacy Risk Pack](https://github.com/ElishaNMakaza/ai-privacy-risk-pack) | Risk scenarios, register, control library and risk appetite for AI systems that collect personal information, ahead of the next Privacy Act tranche | Live |
 | AI Acceptable Use Policy Toolkit | Policy template, shadow AI discovery checklist, tools register and rollout guide | Coming soon |
 | Technology Risk for NDIS Providers | Risk register and control checklist for disability and community care providers | Coming soon |
 | Machine-Speed Attack Control Map | AI-driven attack stages (ARTEX) mapped to CIS Controls, NIST CSF 2.0, ISO 27001 and audit tests | Coming soon |
